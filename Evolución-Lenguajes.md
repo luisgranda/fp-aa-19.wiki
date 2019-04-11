@@ -126,3 +126,71 @@ No eran computadoras ya que no almacenaban información, pero gracias a estos in
   centro de cálculo noruego, Simula 67 introdujo por primera vez los conceptos de clases, corrutinas y subclases. 
 
 - Pascal (1970)      
+
+  Es un lenguaje de programación desarrollado por el profesor suizo Niklaus Wirth. Su objetivo era crear un lenguaje que 
+  facilitara el aprendizaje de la programación a sus alumnos.
+
+- Quinta generación (1970)
+
+  La quinta generación de computadoras, también se conoce por sus siglas en inglés, FGCS (de Fifth Generation Computer 
+  Systems), fue un ambicioso proyecto hecho por Japón a finales de la década de 1970. Su objetivo fue el desarrollo de una 
+  nueva clase de computadoras Utilizar técnicas y tecnologías de inteligencia artificial tanto en el plano del hardware 
+  como del software, usando el lenguaje PROLOG2 en el nivel del lenguaje de la máquina y en la capacidad de resolver 
+  problemas complejos. 
+
+- do (1972)
+
+  Creado para sistemas Unix. Muchos de los lenguajes de programación más populares del mundo son derivados de ellos, entre 
+  ellos tenemos C #, Java, JavaScript, Perl, PHP y Python.
+
+- Ada (1980)
+
+  Es derivado del Pascal. Contratado por el Departamento de Defensa de los EE.UU. en 1977 para el desarrollo de sistemas 
+  de software grandes.
+
+- C ++ (1983) 
+
+  C ++ es un lenguaje de programación diseñado por Bjarne Stroustrup. La intención de su creación fue la extensión del 
+  éxito en el lenguaje de la programación.
+
+- C objetivo (1983)
+
+  Es un lenguaje de programación orientado a objetos creados como superconjunto de C para la implementación de un modelo 
+  de objetos parecido a Smalltalk. Originalmente fue creado por Brad Cox y la corporación StepStone en 1980.
+
+- Perl (1987)
+
+  Larry Wall comenzó a trabajar en Perl en 1987 mientras trabajaba como programador en Unisys and emitido la versión 1.0 
+  en el grupo de noticias comp.sources.misc el 18 de diciembre de 1987. El lenguaje se expande rápidamente en los 
+  siguientes años. Perl 2, publicado en 1988, aportó un mejor motor de expresiones regulares. Perl 3, publicado en 1989, 
+  añadió soporte para datos binarios.
+
+- Phyton (1991)
+
+  Se remonta hacia finales de los años 80 principio de los 90s1 y su implementación se inició en diciembre de 1992 cuando 
+  en Navidad Guido Van Rossum que trabajaba en el (CWI) (un centro de investigación holandés de carácter oficial) para que 
+  empiece el proyecto como un pasatiempo dándole continuidad en el lenguaje de la programación ABC del que había sido 
+  formado en el equipo de desarrollo en el CWI.
+
+- Rubí (1993)
+
+   Fue inventado por Yukihiro "Matz" Matsumoto, en Japón, lanzado al mundo en 1995. Ruby es un lenguaje interpretado, de 
+  código abierto, y orientado a objetos.
+
+- Java (1995) 
+
+  El lenguaje de la programación Java fue desarrollado por James Gosling de Sun Microsystems y fue publicado en 1995 como 
+  un componente fundamental de la plataforma Java de Sun Microsystems.
+
+- JavaScript (1995)
+
+  Javascript es un lenguaje de programación interpretado dialecto del estándar ECMAScript. Se define como orientado a 
+  objetos2, basado en prototipos, imperativo, débilmente tipado y dinámico. Diseñado por: Netscape Communications Corp, 
+  Fundación Mozilla.
+
+- PHP (1995) 
+
+  Creado por Rasmus Lerdorf, la primera encarnación de PHP era un conjunto simple de archivos binarios Interfaz de 
+  pasarela común (CGI, por sus siglas en inglés) Escrito en el lenguaje de la programación C. Originalmente utilizado para 
+  rastrear visitas de su currículum en línea, llamado al conjunto de guiones "Página de inicio personal Herramientas ", 
+  más frecuentemente referenciado como" Herramientas PHP ".
